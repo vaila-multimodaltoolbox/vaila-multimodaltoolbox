@@ -3,7 +3,7 @@
 <p align="center">
   <img src="vaila.png" alt="vailá Multimodal Toolbox Logo" width="160"/>
 </p>
-
+    
 <p align="center">
   <a href="https://www.gnu.org/licenses/agpl-3.0.html"><img src="https://img.shields.io/badge/License-AGPLv3-blue.svg" alt="License: AGPLv3"></a>
   <img src="https://img.shields.io/badge/Python-3.12%2B-3776AB.svg" alt="Python 3.12+">
